@@ -1,13 +1,27 @@
 import re,os,json,csv,html,collections,shutil,unicodedata
 from lxml import etree
-S='/home/claude/src/'; O='/home/claude/archive/'
+S='/home/claude/src/'; O='/home/claude/archive2/'
 shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'texts'); os.makedirs(O+'data')
 csv.field_size_limit(10**9)
 G=[l.rstrip('\n').split('\t') for l in open('/home/claude/scripts/glossary.tsv',encoding='utf8')]
 GR=[(re.compile(r'(?<![\w-])(?:'+g[0]+r')(?![\w]|-(?!s\b))'),g[1]) for g in G]
+TR='1';LANG='en';TRANS='древний носитель'
+G2=[l.rstrip('\n').split('\t') for l in open('/home/claude/scripts/glossary2.tsv',encoding='utf8') if l.strip()]
+GR={'1':GR}
+for k,f,n,_ in G2: GR.setdefault(k,[]).append((re.compile(r'(?<![\w-])(?:'+f+r')(?![\w])'),n))
 def ru(t):
-    c=[(len(r.findall(t)),n) for r,n in GR]; return [n for k,n in sorted(c,key=lambda x:-x[0]) if k][:14]
-CAT=[];J=open(O+'data/corpus.jsonl','w',encoding='utf8');stats=collections.defaultdict(lambda:[0,0,0])
+    c=[(len(r.findall(t)),n) for r,n in GR[TR]]; return [n for k,n in sorted(c,key=lambda x:-x[0]) if k][:14]
+CIV={'1':'Месопотамия','2':'Египет','3':'Индия','4':'Иран','5':'Китай'}
+DIR={'1':'1_mesopotamia','2':'2_egypt','3':'3_india','4':'4_iran','5':'5_china'}
+CAT=[];JS={}
+class _J:
+    def write(self,l):
+        c=json.loads(l)['collection']; k=c.split(' ')[0]
+        if k not in JS: JS[k]=open(O+f'data/{DIR[k[0]]}__{SLUG[k]}.jsonl','w',encoding='utf8')
+        JS[k].write(l)
+J=_J()
+SLUG={'1.1':'sumer_literature','1.2':'assyrian_archives','1.3':'royal_inscriptions','1.4':'tablets_cdli','1.5':'classic_translations','1.6':'classic_studies','2.1':'literature','2.2':'pyramid_texts','2.3':'book_of_the_dead','2.4':'medicine','2.5':'letters','2.6':'tomb_inscriptions','2.7':'state_and_amarna','2.8':'temple_accounts','2.9':'classic_translations','3.1':'rigveda','3.2':'atharvaveda','3.3':'yajurveda','3.4':'satapatha_brahmana','4.1':'gathas_yasna','4.2':'younger_avesta','5.1':'shujing','5.2':'shijing','5.3':'yijing'}
+stats=collections.defaultdict(lambda:[0,0,0])
 def sp(t):
     t=re.sub(r'\s+',' ',t).strip(); t=re.sub(r'\s+(?!\.\.\.)([,.;:!?)\]”’])',r'\1',t); t=re.sub(r'([(\[“])\s+',r'\1',t); return t
 def chunks(ps,lim=1800):
@@ -23,11 +37,11 @@ def chunks(ps,lim=1800):
     return out
 def reg(id,title,coll,grade,period,genre,src,url,lic,path,ps):
     body='\n\n'.join(ps); r=ru(title+' '+body)
-    CAT.append([id,title,coll,grade,period,genre,len(body.split()),src,url,lic,path])
+    CAT.append([id,CIV[TR],title,coll,grade,period,genre,len(body.split()),LANG,TRANS,src,url,lic,path])
     st=stats[coll];st[0]+=1;st[1]+=len(body.split())
     for i,c in enumerate(chunks(ps)):
         st[2]+=1
-        J.write(json.dumps(dict(id=f'{id}#{i+1}',text=f'{title}\n'+(f'[рус.: {", ".join(r)}]\n' if r else '')+c,title=title,collection=coll,reliability=grade,period=period,genre=genre,lang='en',source=src,url=url,license=lic),ensure_ascii=False)+'\n')
+        J.write(json.dumps(dict(id=f'{id}#{i+1}',text=f'{title}\n'+(f'[рус.: {", ".join(r)}]\n' if r else '')+c,title=title,collection=coll,reliability=grade,period=period,genre=genre,lang=LANG,civilization=CIV[TR],transmission=TRANS,source=src,url=url,license=lic),ensure_ascii=False)+'\n')
     return r
 def fm(**k): return '---\n'+''.join(f'{a}: {json.dumps(b,ensure_ascii=False)}\n' for a,b in k.items())+'---\n\n'
 def w(p,t):
@@ -85,8 +99,8 @@ for f in sorted(os.listdir(E+'translations')):
         if m and m[-1].startswith('**№') and not p.startswith(('**','#')): m[-1]+=' '+p
         else: m.append(p)
     d,g=CR[n[0]]; slug=re.sub(r'[^a-z0-9]+','_',unicodedata.normalize('NFD',title).encode('ascii','ignore').decode().lower()).strip('_')[:60]
-    path=f'texts/01_sumer_literature/{d}/{n}_{slug}.md'; url='https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.'+n
-    r2=reg('ETCSL-'+n,title,'01 Шумерская литература','A','копии в основном ок. 2100–1700 до н.э.',g,srcE,url,LE,path,m)
+    path=f'texts/1_mesopotamia/01_sumer_literature/{d}/{n}_{slug}.md'; url='https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.'+n
+    r2=reg('ETCSL-'+n,title,'1.1 Шумерская литература','A','копии в основном ок. 2100–1700 до н.э.',g,srcE,url,LE,path,m)
     w(path,fm(id='ETCSL-'+n,title=title,genre=g,period='копии в основном ок. 2100–1700 до н.э.',original_language='шумерский',translation='английский, научный перевод',reliability='A',names_ru=r2,source=srcE,url=url,license=LE)+f'# {title}\n\n'+'\n\n'.join(m)+'\n')
 # originals
 for f in sorted(os.listdir(E+'transliterations')):
@@ -95,7 +109,7 @@ for f in sorted(os.listdir(E+'transliterations')):
         ws=[(x.get('form') or '') for x in l.iter('w')]
         L.append((l.get('n') or '')+'. '+' '.join(ws).replace('c','š').replace('C','Š').replace('j','ĝ').replace('J','Ĝ').replace('X','…'))
     title=clean(r.find('.//titleStmt/title').itertext().__next__())
-    w(f'originals_sumerian/{n}.txt',f'{title}\nETCSL c.{n} | {LE}\n\n'+'\n'.join(L)+'\n')
+    w(f'originals/sumerian/{n}.txt',f'{title}\nETCSL c.{n} | {LE}\n\n'+'\n'.join(L)+'\n')
 # ---------- Oracc
 NS='{http://www.tei-c.org/ns/1.0}'
 def br(t):
@@ -118,9 +132,9 @@ for f in sorted(glob.glob(S+'gaigutherz_Akkademia/raw_data/tei/**/*.xml',recursi
     k=re.search(r'(saas?\d+|rinap\d|babylon\d+|riao|suhu)-teiCorpus',f)[1]; vt,g=V[k].split('|')
     proj=f.split('/raw_data/tei/')[1].split('/')[0]
     pj=proj if proj in('riao','suhu') else f'{proj}/{k}'
-    coll='02 Ассирийские архивы (SAA)' if proj=='saao' else '03 Царские надписи Ассирии и Вавилонии'
+    coll='1.2 Ассирийские архивы (SAA)' if proj=='saao' else '1.3 Царские надписи Ассирии и Вавилонии'
     sub='02_assyrian_archives' if proj=='saao' else '03_royal_inscriptions'
-    name=(k.upper() if proj=='saao' else k)+' '+vt; path=f"texts/{sub}/{k}_{re.sub(r'[^a-z0-9]+','_',vt.lower()).strip('_')[:55]}.md"
+    name=(k.upper() if proj=='saao' else k)+' '+vt; path=f"texts/1_mesopotamia/{sub}/{k}_{re.sub(r'[^a-z0-9]+','_',vt.lower()).strip('_')[:55]}.md"
     if proj=='saao': src=f'State Archives of Assyria online ({k.upper()}), Oracc'
     else: src=f'Oracc {pj} (Munich Open-access Cuneiform Corpus Initiative / RINAP)'
     LO='CC BY-SA 3.0'; out=[]
@@ -183,7 +197,7 @@ for gi,items in sorted(B.items()):
     for a,r,ls in items: per[r['period'] or 'период не указан'].append((a,r,ls))
     for p,its in per.items():
         ps_=re.sub(r'[^a-z0-9]+','_',p.split('(')[0].lower()).strip('_') or 'unknown'
-        path=f"texts/04_tablets_cdli/{GE[gi][1]}/{ps_}.md"; out=[]
+        path=f"texts/1_mesopotamia/04_tablets_cdli/{GE[gi][1]}/{ps_}.md"; out=[]
         for a,r,ls in sorted(its,key=lambda x:int(x[0])):
             pid='P'+a.zfill(6); t='';ps=[]
             for ln,x in ls:
@@ -195,7 +209,7 @@ for gi,items in sorted(B.items()):
             if t: ps.append(t)
             elif ps and ps[-1].startswith('('): ps.pop()
             url='https://cdli.earth/'+pid; ti=r['designation'] or pid
-            r2=reg('CDLI-'+pid,f"{ti} ({GE[gi][2]}, {p})",'04 Таблички CDLI','B',p,(r['genres'] or GE[gi][2]),srcC,url,LC,path,ps)
+            r2=reg('CDLI-'+pid,f"{ti} ({GE[gi][2]}, {p})",'1.4 Таблички CDLI','B',p,(r['genres'] or GE[gi][2]),srcC,url,LC,path,ps)
             out.append(f"## {ti} [{pid}]\n\nПериод: {p}. Место находки: {r['provenience'] or 'неизвестно'}. Жанр: {r['genres'] or '—'}. Источник: {url}\n"+(f'Имена и темы (рус.): {", ".join(r2)}\n' if r2 else '')+'\n'+'\n\n'.join(ps))
         w(path,fm(title=f'{GE[gi][2]} — {p}',period=p,reliability='B',texts=len(out),translation='английский, переводы сотрудников и участников CDLI',source=srcC,license=LC)+'\n\n'.join(out)+'\n')
 print('CDLI пропущено',dict(sk))
@@ -217,8 +231,8 @@ GB=[('9914','05','Budge — The Babylonian Legends of the Creation (Enuma Elish)
 ('30508','07','Gunn — The Instruction of Ptah-Hotep and Ke-Gemni, 1906','египетские поучения','C'),
 ('7386','07','Petrie, Griffith — Egyptian Tales, First Series, 1895','египетские сказки','C'),
 ('7413','07','Petrie, Griffith — Egyptian Tales, Second Series, 1895','египетские сказки','C')]
-SN={'05':'05_classic_translations_1898_1921','06':'06_classic_studies_1898_1916','07':'07_egypt_classic_translations'}
-CN={'05':'05 Классические переводы (1898–1921)','06':'06 Классические исследования (1898–1916)','07':'07 Египет: классические переводы'}
+SN={'05':'05_classic_translations','06':'06_classic_studies','07':'09_classic_translations'}
+CN={'05':'1.5 Классические переводы (1903–1928)','06':'1.6 Классические исследования (1898–1916)','07':'2.9 Египет: классические переводы'}
 for no,c,ti,g,gr in GB:
     d=glob.glob(S+f'gut/*_{no}')[0]; fs=[f'{d}/{no}{x}.txt' for x in('-0','-8','')]; f=next(x for x in fs if os.path.exists(x))
     b=open(f,'rb').read()
@@ -230,16 +244,23 @@ for no,c,ti,g,gr in GB:
     t=re.sub(r'\n\s*(E-text prepared|Produced by|Transcribed)[^\n]*(\n[^\n]+)*','\n',t,count=1)
     ps=[p.strip('\n') for p in re.split(r'\n\s*\n',t) if p.strip()]
     ps=[re.sub(r'\s*\n\s*',' ',p).strip() if sum(len(x)>50 for x in p.split('\n'))>=len(p.split('\n'))*0.5 else '\n'.join(x.strip() for x in p.split('\n')) for p in ps]
-    slug=re.sub(r'[^a-z0-9]+','_',ti.lower()).strip('_')[:60]; path=f'texts/{SN[c]}/{slug}.md'
+    slug=re.sub(r'[^a-z0-9]+','_',ti.lower()).strip('_')[:60]; TR='2' if c=='07' else '1'; path=f'texts/{DIR[TR]}/{SN[c]}/{slug}.md'
     per='источники III–I тыс. до н.э.'; url=f'https://www.gutenberg.org/ebooks/{no}'; src='Оцифровка Project Gutenberg'
     r2=reg('PG-'+no,ti,CN[c],gr,per,g,src,url,'общественное достояние',path,ps)
     w(path,fm(id='PG-'+no,title=ti,genre=g,reliability=gr,note='Старый академический труд: чтения имён и часть выводов устарели, сверять с A',names_ru=r2,source=src,url=url,license='общественное достояние')+f'# {ti}\n\n'+'\n\n'.join(ps)+'\n')
-J.close()
+
+exec(open('/home/claude/scripts/build_other.py',encoding='utf8').read())
+[x.close() for x in JS.values()]
 with open(O+'CATALOG.csv','w',encoding='utf-8-sig',newline='') as f:
-    c=csv.writer(f);c.writerow('id,название,раздел,достоверность,период,жанр,слов,источник,ссылка,лицензия,файл'.split(','));c.writerows(CAT)
+    c=csv.writer(f);c.writerow('id,цивилизация,название,раздел,достоверность,период,жанр,слов,язык_перевода,передача,источник,ссылка,лицензия,файл'.split(','));c.writerows(CAT)
 with open(O+'texts/00_glossary_ru.md','w',encoding='utf8') as f:
     f.write('# Словарь имён: английские и шумеро-аккадские формы → русские\n\nСправочник составлен для этого архива (не древний источник).\n\n')
     for g in G: f.write(f"- **{g[1]}** — {re.sub(r'\(\?!.*?\)','',g[0]).replace('|',', ')}"+(f'. {g[2]}' if g[2] else '')+'\n')
+with open(O+'texts/00_glossary_ru.md','a',encoding='utf8') as f:
+    for k in '2345':
+        f.write(f'\n## {CIV[k]}\n\n')
+        for a,b,c,d in G2:
+            if a==k: f.write(f"- **{c}** — {b.replace('|',', ')}"+(f'. {d}' if d else '')+'\n')
 json.dump(stats,open('/home/claude/scripts/stats.json','w'),ensure_ascii=False,indent=1)
 for k,v in stats.items(): print(k,v)
 print(len(CAT))

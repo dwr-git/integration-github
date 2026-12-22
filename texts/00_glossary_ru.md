@@ -109,3 +109,134 @@
 - **брак, жена** — marriage, wife
 - **раб** — slave, slaves
 - **свидетель, сделка** — witness, witnesses
+
+## Египет
+
+- **Ра (Ра-Хорахти)** — Re, Ra, Râ, Rê, Rā, Re-Harachte. бог солнца
+- **Осирис** — Osiris. бог умерших и воскресения
+- **Исида** — Isis. богиня, супруга Осириса
+- **Хор (Гор)** — Horus, Haroeris. бог царской власти
+- **Сет** — Seth, Sut. бог пустыни и бури
+- **Нефтида** — Nephthys. сестра Исиды
+- **Анубис** — Anubis. бог погребения
+- **Тот** — Thot, Thoth. бог письма и мудрости
+- **Хатхор** — Hathor. богиня любви
+- **Птах** — Ptah. бог-творец Мемфиса
+- **Амон (Амон-Ра)** — Amun, Amen, Amon, Amun-Re, Amen-Ra. бог Фив
+- **Атон** — Aton, Aten. солнечный диск
+- **Атум** — Atum, Tem, Temu. бог-творец Гелиополя
+- **Геб** — Geb, Seb. бог земли
+- **Нут** — Nut. богиня неба
+- **Шу** — Schu, Shu. бог воздуха
+- **Тефнут** — Tefnut. богиня влаги
+- **Маат** — Maat, Maāt, Maat's. истина и порядок
+- **Сехмет** — Sachmet, Sekhet, Sekhmet. богиня-львица
+- **Хнум** — Chnum, Khnum, Khnemu. бог-гончар
+- **Себек** — Sobek, Sebek. бог-крокодил
+- **Нейт** — Neith. богиня Саиса
+- **Сокар** — Sokar, Seker. бог некрополя
+- **Апоп** — Apophis, Āpep, Apep. змей хаоса
+- **Хепри** — Khepera, Chepri, Khepri. утреннее солнце
+- **Упуаут** — Upuaut, Wepwawet, Ap-uat. бог-проводник
+- **Хентиаментиу** — Chentiamentiu, Khent-Amenti. «первый из западных»
+- **Бастет** — Bastet, Bast. богиня-кошка
+- **Эхнатон** — Echnaton, Akhenaten, Amenhotep IV, Amenophis IV. фараон-реформатор
+- **Рамсес** — Ramses, Rameses. фараоны
+- **Сети** — Sethos, Seti. фараоны
+- **Тутмос** — Thutmosis, Thothmes. фараоны
+- **Хуфу (Хеопс)** — Cheops, Chufu, Khufu. фараон
+- **Снофру** — Snofru, Sneferu. фараон
+- **Унис** — Unas. фараон
+- **Тети** — Teti. фараон
+- **Пепи** — Pepi. фараон
+- **Меренра** — Merenre. фараон
+- **Птаххотеп** — Ptahhotep, Ptah-hotep. мудрец
+- **Имхотеп** — Imhotep. мудрец
+- **Синухе** — Sinuhe. герой повести
+- **Фивы** — Theben, Thebes. город
+- **Мемфис** — Memphis. город
+- **Гелиополь (Иуну)** — Heliopolis, Annu. город
+- **Абидос** — Abydos. город Осириса
+- **Пунт** — Punt. страна
+- **Нубия (Куш)** — Nubien, Kusch, Nubia. страна
+- **загробный мир (Дуат)** — Duat, Dat, Unterwelt, Tuat, Underworld
+- **жертвоприношения** — Totenopfer, Opfergabe, Opfergaben, offerings, Opfer
+- **суд мёртвых, весы** — Totengericht, Waage, Balance
+- **лекарство, медицина** — Heilmittel
+- **ка (жизненная сила)** — Ka, Kas
+- **ба (душа)** — Ba, Bas
+- **гробница** — Grab
+- **Нил** — Nil, Nile
+- **магия** — Zauber, Zauberspruch, Magie, magic
+- **поучение, мудрость** — Lehre, Weisheit
+
+## Индия
+
+- **Индра** — Indra. царь богов, победитель Вритры
+- **Агни** — Agni. бог огня
+- **Сома** — Soma. священный напиток и бог
+- **Варуна** — Varuna, Varuṇa, Varuna. бог мирового порядка
+- **Митра** — Mitra. бог договора
+- **Сурья** — Surya, Sūrya, Sûrya. солнце
+- **Савитар** — Savitar, Savitr, Savitri. солнечный бог
+- **Ушас (заря)** — Usas, Ushas, Uṣas, Dawn. богиня зари
+- **Рудра** — Rudra. грозный бог, предшественник Шивы
+- **Маруты** — Maruts, Marut. боги бури
+- **Ваю** — Vayu, Vāyu, Vâyu. бог ветра
+- **Вата** — Vata, Vâta. ветер
+- **Ашвины** — Asvins, Aśvins, Açvins, Ashvins, Asvin. близнецы-целители
+- **Вишну** — Visnu, Vishnu, Viṣṇu, Vishnu. бог трёх шагов
+- **Яма** — Yama. царь умерших
+- **Вритра** — Vrtra, Vritra, Vṛtra. дракон, запирающий воды
+- **Пушан** — Pusan, Pūṣan, Pushan, Pûshan. бог путей
+- **Адити** — Aditi. мать богов
+- **Адитьи** — Adityas, Ādityas, Âdityas. сыновья Адити
+- **Праджапати** — Prajapati, Prajāpati, Pragâpati, Prajâpati. владыка творений
+- **Брихаспати** — Brhaspati, Brihaspati, Bṛhaspati, Brahmanaspati. жрец богов
+- **Вишведевы (все боги)** — Visvedevas, Viśvedevas, Visve Devas, All-Gods
+- **Пуруша** — Purusa, Purusha, Puruṣa. первочеловек
+- **Тваштар** — Tvastar, Tvashtri, Tvaṣṭar. бог-мастер
+- **Сарасвати** — Sarasvati, Sarasvatī, Sarasvatî. река и богиня
+- **асуры** — Asuras, Asura
+- **ракшасы (демоны)** — Raksasas, Rakshas, Raksas, Rākṣasas
+- **риши (мудрецы)** — Rsis, Rishis, Rishi, Ṛṣis
+- **жертвоприношение** — sacrifice, Sacrifice
+- **заговор, оберег** — charm, Charm, amulet
+- **сотворение мира** — Creation
+
+## Иран
+
+- **Ахура-Мазда** — Ahura Mazda, Ahura, Mazda. верховный бог
+- **Заратуштра (Зороастр)** — Zarathustra, Zarathustra, Zarathuṣtra, Zoroaster. пророк
+- **Ангра-Майнью (Ахриман)** — Angra Mainyu, Ahriman, Evil Spirit. злой дух
+- **Аша (истина, праведность)** — Asha, Righteousness
+- **Воху-Мана (благая мысль)** — Vohu Manah, Vohu Manô, Good Mind
+- **Митра** — Mithra. бог договора
+- **Хаома** — Haoma, Homa. священный напиток
+- **Анахита** — Anâhita, Ardvi Sûra, Anahita. богиня вод
+- **Тиштрия** — Tistrya, Tistrya. Сириус, податель дождя
+- **Веретрагна** — Verethraghna. бог победы
+- **Сраоша** — Sraosha. послушание
+- **Йима** — Yima. первый царь
+- **дэвы (демоны)** — Daêva, Daêvas, Daevas, Dævas, Daêvas'
+- **фраваши (духи-хранители)** — Fravashis, Fravashi
+- **Амеша-Спента (бессмертные святые)** — Amesha-Spentas, Amesha-Spentas, Ameshaspends, Ameshôspends
+- **Друдж (ложь)** — Druj, Drug, Lie-demon
+
+## Китай
+
+- **Небо (Тянь)** — Heaven, heaven
+- **Ди (Шан-ди, верховный владыка)** — Tî, Ti, Shang Tî, God
+- **Яо** — Yâo, Yao. легендарный император
+- **Шунь** — Shun. легендарный император
+- **Юй Великий** — Yü, Yu. усмиритель потопа
+- **Ся** — Hsiâ, Hsia. легендарная династия
+- **Шан (Инь)** — Shang, Yin. династия
+- **Чжоу** — Kâu, Chow, Chou. династия
+- **Вэнь-ван** — Wăn, Wên, Wan. чжоуский царь
+- **У-ван** — Wû, Woo. чжоуский царь
+- **Чэн Тан** — Thang, T'ang, T‘ang. основатель Шан
+- **Чэн-ван** — Khăng, Ch'êng, Ch‘êng. чжоуский царь
+- **гадание по панцирю** — divination, tortoise-shell, tortoise
+- **предки, храм предков** — ancestors, ancestral temple
+- **гексаграмма** — hexagram, Hexagram
