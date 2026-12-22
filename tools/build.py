@@ -164,6 +164,7 @@ for r in csv.DictReader(open(S+'cdli/cdli_cat.csv',encoding='utf8',errors='repla
 GE=[('literary|wisdom|prayer|hymn|myth|divination|astral|ritual|incant|medical|mathem|scient|omen|liturg','literature_science','литература, мудрость, молитвы, магия, медицина'),('official|royal|monument|votive','royal_official','царские и посвятительные надписи'),('letter','letters','письма'),('legal|judicial|contract|sale|inherit|dowr|loan|marriage|adoption|court','legal','право, договоры, суд'),('lexical|school','lexical','словари и школьные тексты'),('','administrative_other','хозяйственные и прочие документы')]
 B=collections.defaultdict(list);sk=collections.Counter();sig=set()
 for a,ls in T.items():
+    if a=='480701': continue  # перевод Спайзера (ANET), авторское право
     r=cat.get(a)
     if not r: sk['нет в каталоге']+=1;continue
     if r['is_artifact_fake'].strip().lower() in('1','true','t','yes'): sk['помечены как подделка']+=1;continue
