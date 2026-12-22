@@ -1,0 +1,301 @@
+Inana and Šu-kale-tuda -- a composite transliteration
+ETCSL c.1.3.3 | CC BY-NC-SA 3.0
+
+1. in-nin me gal-gal-la barag-ge4 he2-du7
+2. {d}inana me gal-gal-la barag kug-ge si-a
+3. {d}inana-ke4 e2-an-na-ka u6 di-de3 gub-ba
+4. ud-ba {lu2}ki-sikil kur-ra ba-e-a-ed3
+5. kug {d}inana-ke4 kur-ra ba-e-a-ed3
+6. niĝ2-erim2 niĝ2-si-sa2 zu-zu-de3
+7. šag4 kalam-ma-ka igi kar2-kar2-de3
+8. lul zid pad3-de3-de3 kur-ra ba-e-a-il2
+9. i3-ne-eš2 lu2 lu2-ra a-na na-an-dug4
+10. lu2 lu2-ra dili a-na na-an-tah
+11. nin-ĝu10 am-da kur-ur2-ra an-da-gub me šu am3-du7-du7
+12. {d}inana tarah-maš kur-bad3-da an-da-gub me šu am3-du7-du7
+13. i3-ne-eš2 lu2 lu2-ra a-na na-an-dug4
+14. lu2-ulu3 lu2-ulu3-ra dili a-na na-an-tah
+15. ud-ba … …-e an mu-un-šub ki mu-un-šub kur-ra ba-e-a-il2
+16. {d}inana-ke4 an mu-un-šub ki mu-un-šub kur-ra ba-e-a-il2
+17. unug{ki}-ga e2-an-na mu-ni-šub kur-ra ba-e-a-il2
+18. zabalam{ki}-a gi-gun4 mu-ni-šub kur-ra ba-e-a-il2
+19. e2-an-na ed2-da-ni … … ĝi6-par4-ra … la2
+20. {d}inana … tug2-ba13 la2 AN-ra … kur-ra ba-e-a-il2
+21. i3-ne-eš2 lu2 lu2-ra a-na na-an-dug4
+22. lu2-ulu3 lu2-ulu3-ra dili a-na na-an-tah
+24. … …
+25. … DIM2
+26. … BA DIM2
+27. … … BA DIM2
+28. … BA DIM2
+29. … … LA2
+30. … AM3
+38. … … … en3 tar ki kiĝ2-ĝa2 … im-mi-in-kuš2-a-ta
+39. dag agrun-na-ĝu10-uš ni2-te-na hu-mu-un-du
+40. i3-ne-eš2 lu2 lu2-ra a-na an-na-dug4
+41. lu2 lu2-ra dili a-na na-an-tah
+44. … … KA … …
+45. … … … ba-ra-an-…
+46. KAB … GA im-dim2-e KA …
+47. ĝiri3-bi … …-e inim im-ma-ab-be2
+48. ĝeštug2-ĝeštug2-ga inim mu-ni-ib-tah-e
+49. ugax{mušen} inim ga-ra-ab-dug4 inim-ĝu10-še3 ĝeštug2-zu
+50. ugax{mušen} eš3-a inim ga-ra-ab-dug4 inim-ĝu10-še3 ĝeštug2-zu
+51. šembi-zid nam-išib eridug{ki}-ga
+52. i3 a bur za-gin3-na-ka ĝal2-la-bi
+53. dag agrun-na-ka gub-ba-bi
+54. tun3 um-me-DU zu2 um-me-gub
+55. umah ga-raš{sar}-ke4 sar nisig-ga-ka ki um-me-ni-tag
+56. … …-ta he2-…-bur12-…
+57. i3-ne-eš2 lu2-u3 lu2-ra a-na na-an-dug4
+58. lu2-u3 lu2-ra dili a-na na-an-tah
+59. uga{mušen} inim lugal-a-na-še3 saĝ keše2 ba-ši-in-ak
+60. šem-bi-zid nam-išib eridug{ki}-ga
+61. i3 a bur za-gin3-na-ka ĝal2-la-bi
+62. dag agrun-na-ka gub-ba-bi
+63. tun3 im-ma-DU zu2 im-ma-gub
+64. umah ga-raš{sar}-ke4 sar nisig-ga-ka ki im-ma-ni-in-tag
+65. …-ta im-mi-in-bur12-bur12
+66. nisig ga-raš{sar}-gin7 sar-e mu2-a
+67. ga-raš{sar}-gin7 nu-erim2 ba-gub-ba si sa2-a a-ba igi im-mi-in-du8-a
+68. igi … i3-ur4-ur4 …br im-ma-ni-mu2-mu2 mu-ĝen-na im-ĝen
+69. mušen uga{mušen}-gin7 a2 lu2 kiĝ2-kiĝ2-e
+70. lag an-še3 sag3-ge-da ki-še3 tuš-u3-da
+71. lag ki-še3 sag3-ge-da an-še3 ed2-de3-da a-ba-a igi im-mi-in-du8-a
+72. uga{mušen} nu-erim2-ta ba-ra-an-zig3
+73. {ĝiš}ĝišnimbar tubax-la2-a-še3 an-na ba-e-a-ed3
+74. šembi-zid … ka-bi ba-du8-du8-a
+75. pa šu gur-gur-ra ka bi2-in-su-ub-su-ub
+76. {ĝiš}ĝišnimbar-gin7 TUR UŠ ki-in-du
+77. ĝiš da-ri2 mu2-a a-ba-a igi im-mi-in-du8-a
+78. {ĝiš}eme-EŠ2.UŠ-{ĝiš}eme-EŠ2.UŠ-bi {ĝiš}šag4-ĝišnimbar-bi na-nam
+79. {ĝiš}eme-šu-ru-ug-{ĝiš}eme-šu-ru-ug-bi {ĝiš}niĝ2-ĝišnimbar-bi na-nam
+80. {ĝiš}peš-tur-ZI-bi eš2-gana2-a-kam
+81. gan2-ne2 lugal-la-ka me-te-aš im-mi-ib-ĝal2
+82. {ĝiš}pa-ni e2-gal lugal-la-ka na de5 ba-ab-šum2-mu
+83. zu2-lum-bi še nir-ra zag-ga sig9-ga-am3
+84. e2 diĝir gal-gal-e-ne-ka me-te-aš im-mi-ib-ĝal2
+85. mušen uga{mušen}-gin7 a2 lu2 kiĝ2-kiĝ2-e
+86. lag an-še3 sag3-ge-da ki-še3 tuš-u3-da
+87. lag ki-še3 sag3-ge-da an-še3 ed2-de3-da a-ba-a igi im-mi-in-du8-a
+88. inim dug4-ga lugal-a-na-ka uga{mušen} abzu-še3 al-kur9
+89. i3-ne-eš2 lu2-u3 lu2-ra a-na na-an-dug4
+90. lu2-u3 lu2-ra dili a-na na-an-tah
+91. … … …br šu-kal-le-tud-da mu-ni na-nam
+92. … dumu {d}igi-sig7-sig7 lu2 … …-ke4
+93. mu2-sar-e a sig10-sig10-ge5-da-ni
+94. nisig-ga da pu2 ak-da-ni
+95. nisig dili-e nu-me-a a-na nu-me-a-bi
+96. ur2-ba im-ta-an-bal zu2 im-ta-an-gaz
+97. tum9-dal a-na-am3 de6-a-bi
+98. igi-ni sahar kur-ra im-mi-ib-ra
+99. ub igi-ni šu sa2-sa2-da-ni
+100. niĝ2 im-ma-ra-an-si-ig zag-bi-a nu-un-zu
+101. sig-še3 igi mu-un-il2 diĝir un3-na kur ud e3-ke4-ne igi bi2-in-du8-ru
+102. nim-še3 igi mu-un-il2 diĝir un3-na kur ud šu2-ke4-ne igi bi2-in-du8-ru
+103. {d}gidim dili du-ra igi mu-ni-in-du8
+104. diĝir dili du-ra ĝiškim mu-ni-in-zu
+105. me šu du7-du7-da igi bi2-in-du8
+106. nam tar-ra diĝir-re-e-ne-še3 igi mu-ni-in-ĝal2
+107. sar-e ki 5 10 nu-te-a-ba
+108. ki-ba ĝiš-an-dul3 1-am3 i3-gub
+109. ĝiš-an-dul3-bi {ĝiš}asal2 ĝissu daĝal-la-kam
+110. ĝissu-bi sig-ga ud zal-e
+111. an-bar7 an-usan-na nu-gi4-gi4
+112. ud-ba nin-ĝu10 an mu-un-niĝin2-na-ta ki mu-un-niĝin2-na-ta
+113. {d}inana an mu-un-niĝin2-na-ta ki mu-un-niĝin2-na-ta
+114. elam{ki} su-bir4{ki}-a mu-un-niĝin2-na-ta
+115. dubur an gil-gi16-il-la mu-un-niĝin2-na-ta
+116. nu-gig kuš2-a-ni-ta im-ma-te dur2-bi-še3 ba-nu2
+117. šu-kal-le-tud-da zag sar-ra-ka-ni igi im-ma-ni-sig10
+118. {d}inana-ke4 {tug2}dara4 me 7 gal4-la-na … DU … …
+119. {tug2}dara4 me 7 gal4-la-na …
+120. su8-ba {d}ama-ušumgal-an-na-da …
+121. gal4-la kug-ga-na lu2 SU … …
+122. šu-kal-le-tud-da mu-un-du8-du8 da-ga-na ba-nu2
+123. ĝiš3 im-ma-ni-in-dug4 ne im-ma-ni-in-su-ub
+124. ĝiš3 ba-ni-in-dug4-ga ne ba-ni-in-su-ub-ba
+125. zag sar-ra-ka-ni im-ma-ši-in-gi4
+126. ud im-zal {d}utu im-ta-e3-a-ra
+127. munus-e ni2-te-a-ni igi im-kar2-kar2
+128. kug {d}inana-ke4 ni2-te-a-ni igi im-kar2-kar2
+129. ud-ba munus-e nam gal4-la-na-še3 a-na im-gu-lu-u8-a-bi
+130. kug {d}inana-ke4 nam gal4-la-na-še3 a-na im-ak-a-bi
+131. pu2 kalam-ma-ka uš2 bi2-ib-si-si
+132. pu2-{ĝiš}kiri6 kalam-ma-ka uš2-am3 i3-tum3-tum3
+133. arad2 lu2-u3 u2 il2-i-de3 ĝen-na uš2-am3 i3-na8-na8
+134. geme2 lu2-u3 a si-si-de3 ĝen-na uš2-am3 im-mi-ib2-si-si
+135. saĝ gig2 uš2-am3 i3-na8-na8 zag-bi nu-un-zu
+136. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+137. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+138. i3-ne-eš2 lu2-u3 lu2-ra a-na na-an-dug4 lu2-u3 lu2-ra dili a-na na-an-tah
+139. lu2-tur ad-da-ni-ir e2-a ba-ši-in-kur9 gu3 mu-na-de2-e
+140. šu-kal-le-tud-da ad-da-ni-ir e2-a ba-an-ši-in-kur9 gu3 mu-na-de2-e
+141. ad-da-ĝu10 mu2-sar-e a sig10-sig10-ge5-da-ĝu10
+142. nisig-ga da pu2 ak-da-ĝu10
+143. nisig dili-e nu-me-a a-na nu-me-a-bi
+144. ur2-ba im-ta-bal zu2 im-ta-gaz
+145. tum9-dal a-na-am3 de6-a-bi
+146. igi-ĝu10 sahar kur-ra im-mi-ib-ra
+147. ub igi-ĝu10 šu tuku-tuku-da-ĝu10
+148. niĝ2 im-ma-ra-si-ig zag-bi nu-zu
+149. sig-še3 igi mu-il2 diĝir un3-na kur ud e3-ke4-ne igi bi2-du8
+150. nim-še3 igi mu-il2 diĝir un3-na kur ud šu2-ke4-ne igi bi2-du8
+151. {d}gidim dili du-ra igi mu-ni-du8
+152. diĝir dili du-ra ĝiškim mu-ni-zu
+153. me šu du7-du7-da igi bi2-du8
+154. nam tar-ra diĝir-re-e-ne-še3 igi mu-ni-ĝal2
+155. sar-re ki 5 10 300 600 nu-te-a-ba
+156. ki-ba ĝiš-an-dul3 1-am3 i3-gub
+157. ĝiš-an-dul3-bi {ĝiš}asal2 ĝissu daĝal-la-ka
+158. ĝissu-bi sig-ga ud zal-e
+159. an-bar7 an-usan-e nu-gi4-gi4
+160. ud-ba nin-ĝu10 an mu-un-niĝin2-na-ta ki mu-un-niĝin2-na-ta
+161. {d}inana an mu-un-niĝin2-na-ta ki mu-un-niĝin2-na-ta
+162. elam{ki} su-bir4{ki}-a mu-un-niĝin2-na-ta
+163. dubur an gil-gi16-il-la mu-un-niĝin2-na-ta
+164. nu-gig kuš2-a-ni-ta im-ma-te dur2-bi-še3 i3-nu2
+165. zag sar-ra-ĝa2-ka igi im-ma-ni-du8
+166. ĝiš3 im-ma-ni-dug4 ne im-ma-ni-su-ub
+167. zag sar-ra-ĝu10-še3 im-ma-ši-gi4
+168. ud-ba munus-e nam gal4-la-na-še3 a-na im-gul-lu-u8-a-bi
+169. {d}inana-ke4 nam gal4-la-na-še3 a-na im-ak-a-bi
+170. pu2 kalam-ma-ke4 uš2 bi2-ib-si-si
+171. pu2-{ĝiš}kiri6 kalam-ma-ka uš2-am3 i3-tum3-tum3
+172. arad2 lu2-u3 u2 il2-i-de3 ĝen-na uš2-am3 i3-na8-na8
+173. geme2 lu2-u3 a si-si-de3 ĝen-na uš2-am3 im-mi-ib2-si-si
+174. saĝ gig2 uš2-am3 i3-na8-na8 zag-bi nu-un-zu
+175. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+176. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+177. lu2-tur ad-da-ni mu-na-ni-ib-gi4-gi4
+178. šu-kal-le-tud-da ad-da-ni mu-na-ni-ib-gi4-gi4
+179. dumu-ĝu10 iri šeš-zu-ne šeš-zu-um he2-eb-us2-en
+180. saĝ gig2 šeš-zu-ne ĝiri3 gub-ba ĝen-na
+181. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3-de3-en
+182. iri šeš-a-ni ni2-bi-a im-us2
+183. saĝ gig2 šeš-a-ni ĝiri3 gub-ba im-ĝen
+184. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3
+185. 2-kam-ma-še3 munus-e nam gal4-la-na-še3 a-na-am3 im-gu-ul-u8-a-bi
+186. {d}inana-ke4 nam gal4-la-na-še3 a-na-am3 im-ak-a-bi
+187. dungu mu-un-u5 dur2 im-gub-be2 gaba im-sal-e
+188. {tum9}u18-lu mar-uru5 huš igi-še3 mu-un-ši-ĝen
+189. pi-li-pi-li dal-ha-mun eĝer-ra-ni-še3 im-us2
+190. ab-ba-šu2-šu2 inim-kur2-dug4-dug4 ad gi4-gi4 …
+191. 7 a-ra2 7 an-edin-na mu-un-da-sug2-sug2-ge-eš
+192. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+193. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+194. lu2-tur ad-da-ni-ir e2-a ba-ši-in-kur9
+195. šu-kal-le-tud-da ad-da-ni-ir gu3 mu-na-de2-e
+196. ad-da-ĝu10 munus a-ra-dug4-ga-ĝu10
+197. 2-kam-ma-še3 munus-e nam gal4-la-na-še3 a-na-am3 im-gul-lu-u8-a-bi
+198. {d}inana-ke4 nam gal4-la-na-še3 a-na bi2-in-ak-a-bi
+199. dungu mu-un-u5 dur2 im-gub-be2 gaba im-sal-e
+200. {tum9}u18-lu mar-uru5 huš igi-še3 mu-un-ši-ĝen
+201. pi-li-pi-li dal-ha-mun eĝer-ra-ni-še3 im-us2
+202. ab-ba-šu2-šu2 inim-kur2-dug4-dug4 ad gi4-gi4 …
+203. 7 a-ra2 7 an-edin-na mu-un-da-sug2-sug2-ge-eš
+204. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+205. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+206. lu2-tur ad-da-ni mu-na-ni-ib-gi4-gi4
+207. šu-kal-le-tud-da ad-da-ni mu-na-ni-ib-gi4-gi4
+208. dumu-ĝu10 iri šeš-zu-ne he2-eb-us2-en
+209. saĝ gig2 šeš-zu-ne ĝiri3 gub-ba ĝen-na
+210. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3-de3-en
+211. iri šeš-a-ni ni2-bi-a im-us2
+212. saĝ gig2 šeš-a-ni ĝiri3 gub-ba im-ĝen
+213. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3
+214. 3-kam-ma-aš munus-e nam gal4-la-ni-še3 a-na im-gu-lu-u8-a-bi
+215. {d}inana-ke4 nam gal4-la-ni-še3 a-na bi2-in-ak-a-bi
+216. umbin KA su-ug-ga 1-am3 šu im-ma-an-ti
+217. he-en-du kalam-ma-ka ba-an-gi16-ib
+218. uĝ3 saĝ gig2 umbin KA su-ug-ga mu-na-ta-ed2-e
+219. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+220. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+221. lu2-tur ad-da-ni-ir e2-a ba-ši-in-kur9
+222. šu-kal-le-tud-da ad-da-ni-ir gu3 mu-na-de2-e
+223. ad-da-ĝu10 munus a-ra-dug4-ga-ĝu10
+224. 3-kam-ma-aš munus-e nam gal4-la-na-še3 a-na-am3 im-gul-lu-u8-a-bi
+225. {d}inana-ke4 nam gal4-la-na-še3 a-na-am3 im-ak-a-bi
+226. umbin KA su-ug-ga 1-am3 šu im-ma-an-ti
+227. he-en-du kalam-ma-ka ba-an-gi16-ib
+228. uĝ3 saĝ gig2 umbin KA su-ug-ga mu-na-ta-ed2-e
+229. lu2 ĝiš3 dug4-ga-ĝu10 kur-kur-ra ga-mu-ni-pad3 im-me
+230. lu2 ĝiš3 dug4-ga-ni kur-kur-ra nu-um-ma-ni-in-pad3-de3
+231. lu2-tur ad-da-ni mu-na-ni-ib-gi4-gi4
+232. šu-kal-le-tud-da ad-da-ni mu-na-ni-ib-gi4-gi4
+233. dumu-ĝu10 iri šeš-zu he2-eb-us2-en
+234. saĝ gig2 šeš-zu-ne ĝiri3 gub-ba ĝen-na
+235. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3-de3-en
+236. iri šeš-a-ni ni2-bi-a im-us2
+237. saĝ gig2 šeš-a-ni ĝiri3 gub-ba im-ĝen
+238. munus-e šag4 kur-kur-ra-ka nu-um-ma-ni-in-pad3
+239. ud im-zal {d}utu im-ta-e3-a-ra
+240. munus-e ni2-te-a-ni igi im-kar2-kar2
+241. kug {d}inana-ke4 ni2-te-a-ni igi im-kar2-kar2
+242. e ĝa2-a a-ba-a ma-ab-sig10-ge
+243. e ĝa2-a a-ba-a ma-ab-aĝ2-e
+244. e-ne-eĝ3 a-a ugu-ĝu10 {d}am-an-ki-ka3 nam-me-a
+245. abzu eridug{ki}-ga {d}en-ki-ka3-še3 kug {d}inana-ke4 ĝiri3 im-ma-an-gub
+246. nam-bi-še3 ur2 im-ma-an-dun-dun šu ba-an-na-la2-la2
+247. a-a {d}en-ki he2-en-ga-mu-e-sig10 he2-en-ga-mu-e-aĝ2 he2-en-ga-mu-e-tah
+248. lu2-bi abzu-ta šu-ĝa2 u3-mu-e-ri-ze2-eĝ3
+249. eš3 e2-an-na-ĝu10-še3 ze2-ba-bi da-an-kur9
+250. {d}en-ki-ke4 i3-sag9 mu-na-ab-be2 he2-am3 mu-na-ab-be2
+251. kug {d}inana abzu eridug{ki}-ta im-ma-da-ra-ta-e3
+252. ni2-te-a-ni {d}tir-an-na-gin7 an-na ba-an-gi16-ib ki ba-da-an-us2
+253. ulu3 i3-dib-be2 me-er i3-dib-be2
+254. šu-kal-le-tud-da dili-ni ni2-ta ba-ab-tur-tur-re
+255. munus-e šag4 kur-kur-ra-ka im-ma-na-ni-in-pad3
+256. kug {d}inana-ke4 šu-kal-le-tud-da-ar gu3 mu-na-de2-e
+257. a-gin7-nam … … … NI ĝal2
+258. UR PI BA …
+259. anše PI ba-… …
+260. šah2 PI BA …
+262. šu-kal-le-tud-da kug {d}inana-ra mu-na-ni-ib-gi4-gi4
+263. nin-ĝu10 mu2-sar-e a sig10-sig10-ge5-da-ĝu10
+264. nisig-ga da pu2 ak-da-ĝu10
+265. nisig dili-e nu-me-a a-na nu-me-a-bi
+266. ur2-ba im-ta-bal zu2 im-ta-gaz
+267. tum9-dal a-na-am3 de6-a-bi
+268. igi-ĝu10 sahar kur-ra im-mi-ib-ra
+269. ub igi-ĝu10 šu tuku-tuku-da-ĝu10
+270. niĝ2 im-ma-ra-si-ig zag-bi nu-zu
+271. sig-še3 igi mu-il2 diĝir un3-na kur ud e3-ke4-ne igi bi2-du8
+272. nim-še3 igi mu-il2 diĝir un3-na kur ud šu2-ke4-ne igi bi2-du8
+273. {d}gidim dili du-ra igi mu-ni-in-du8
+274. diĝir dili du-ra igi mu-un-ĝa2-ĝa2
+275. me šu du7-du7-da igi bi2-in-du8
+276. nam tar-ra diĝir-re-e-ne-še3 igi-ni mu-ni-ĝal2
+277. sar-e ki 300 600 nu-te-a-ba
+278. ki-ba ĝiš-an-dul3 1-am3 i3-gub
+279. ĝiš-an-dul3-bi {ĝiš}asal2 dug3 ĝissu daĝal-la-kam
+280. ĝissu-bi sig-ga ud zal-la
+281. an-bar7 an-usan-na nu-gi4-gi4
+282. ud-ba nin-ĝu10 an mu-niĝin2-na-ta ki mu-niĝin2-na-ta
+283. {d}inana an mu-niĝin2-na-ta ki mu-niĝin2-na-ta
+284. elam{ki} su-bir4{ki}-a mu-niĝin2-na-ta
+285. dubur an gil-gi16-il-la mu-un-niĝin2-na-ta
+286. nu-gig kuš2-a-ni-ta im-ma-te dur2-bi-še3 i3-nu2
+287. zag sar-ra-ĝa2 igi im-ma-ni-sig10
+288. ĝiš3 im-ma-ni-dug4 ne im-ma-ni-su-ub
+289. zag sar-ra-ĝu10-še3 im-ma-ši-in-gi4
+290. ur5-gin7 hu-mu-na-ab-be2-a-ka
+291. … bi2-in-ra
+292. … ba-an-tah
+293. … ba-an-gi4
+294. … … … nam mu-ni-ib-tar-re
+295. kug {d}inana-ke4 šu-kal-e-tud-da-ar gu3 mu-na-de2-e
+296. ĝen-na ba-ug5-ge-en nam-ĝu10 mu-zu nam-ba-da-ha-lam-e
+297. mu-zu en3-du-a he2-ĝal2 en3-du he2-dug3-ge
+298. nar tur-e e2-gal lugal-la-ka hu-mu-ni-in-ku7-ku7-de3
+299. sipad-de3 dun5-dun5 {dug}šakir3-ra-ka-na dug3-ge-eš he2-em-mi-ib-be2
+300. sipad-tur-re ki udu lu-a-na mu-zu he2-em-tum2-tum2-mu
+301. e2-gal edin-na e2-zu he2-a
+302. … … DU-a-ni gu3 re-a … ha-an-ši-ĝa2-ĝa2
+303. MIR … … … NE ga-e-ši-dub2
+304. tug2 … … NE ga-e-ši-si-ig
+305. a … … … u5-a-ĝu10-ne
+306. A … … KA …-ši-ĝa2-ĝa2
+307. šu-kal-e-tud-da … …
+309. … nam tar-ra
+310. … {d}inana za3-mi2

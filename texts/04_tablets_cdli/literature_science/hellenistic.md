@@ -1,0 +1,31 @@
+---
+title: "литература, мудрость, молитвы, магия, медицина — Hellenistic (323-63 BC)"
+period: "Hellenistic (323-63 BC)"
+reliability: "B"
+texts: 2
+translation: "английский, переводы сотрудников и участников CDLI"
+source: "CDLI (Cuneiform Digital Library Initiative), cdli.earth; выгрузка из cdli-gh/ETCSL2conll"
+license: "CDLI terms of use: свободно с указанием источника"
+---
+
+## TCL 06, 51 [P363723]
+
+Период: Hellenistic (323-63 BC). Место находки: Uruk (mod. Warka). Жанр: Literary. Источник: https://cdli.earth/P363723
+Имена и темы (рус.): Ан (Ану), Инанна (Иштар), Энлиль, Нанна (Суэн, Син), Энки (Эа, Эйя), Эанна, ме, божественные силы, Ниншубур, подземный мир (Кур, Иркалла)
+
+Holy An, the great words of his mouth are not to be abrogated. The great gods bow down to him, like a curved staff, in approval of and in prayer to him. What you command is just. (Like) what a prince or lord has uttered, what you have commanded is obeyed. An, your lofty command takes precedence, who would say No to you? Father of the gods, your word, the foundation of heaven and earth, no god fails to heed it. Lord, you are the leader who takes only his own counsel, what should be our counsel? Grant your strength to the maiden Ištar, whom you have loved. Your reliable approval, weighty as heaven, make known (to her) in our assembly. Give to the mistress, whom you have loved, your combined divine powers. Let Kišar truly be the spouse equal with you, may she rise to the (equivalent) authority of your name. Moreover, in addition let her carry out herself the decrees of Enlil and Enki. When she alone has taken hold of the nose-rope of heaven and earth, she shall be our strength! For An, the pleasant conversation produced happiness. He in his goodness of heart treated holy Inanna well. The commands of my Anu-ship are the complex fundament(?) of heaven which cannot be equaled. My fixed boundaries whose exteriors are fearsome and know no approaching, I am Anšar/Anu, the king's helper, do take hold of their band. Do take for yourself the entire extent of their territory, exercise alone the ruling of them! Come, rise up to my dais of kingship and dwell in the heights! Corresponding to my called name, may Exalted Kišar/Antu be your called name! My faithful vizier, whose lips are prized, who is aware of my secrets, Ninšubur, my fitting vizier, shall exercise the status of father with you. May he (standing) before you constantly present auspicious words from (every) god and goddess. At the eternal foundation of heaven and earth and by the enduring designs of the gods, when, in the beginning, Anu, Enlil and Ea allotted the shares,
+
+(reverse)
+
+for the two gods, the watchmen of heaven and netherworld, the ones who open the door of Anu, for moon-god and sun-god the night and day were made in equal parts, and from the bottom of heaven to the top of heaven they assign them their tasks: to keep all the stars of heaven on course as in a furrow, to make the leading gods keep to their paths like oxen. Up into that place, Inanna, rise to the rulership of them all! Lady, you be the brightest of them, so may they call you Ištar of the Stars! May your high position (relative to them) alternate between the two sides (east and west) triumphantly! May your splendor be as abundant as that of the moon and sun in (their) watches. May the flaring glow of your torch shine high in the sky! May the people marvel at you as one for whom among the gods there is none to check up on her. After the lord had bestowed (these) great powers upon the daughter of Sîn, he did not keep her away from the shrine Eanna, her sacred chamber. After king Anu had bestowed the great powers upon her, they presented to her the shrine Eanna, her sacred chamber. He covered her figure with the ceremonial garment of Anu-hood, the brilliant splendor of Sîn. He made her appear like the day with superb ornaments, the ornaments of divinity. He enhanced her arm with the scepter of kingship, the fierce wood (staff), the unsparing weapon. A glorious crown which is like (that on) the head of Nanna he set (firmly) upon her head. O Hierodule, my important decisions, divine powers which could not be asked for (by anyone else) I have assigned to you. Like me, may Enlil, king of all the lands, treat you well! Because of this Lord Nunamnira became happy, his liver surged with joy. 3rd tablet of Exalted Lady Who Alone is Mighty, not finished. Tablet of {m}21-35-35-26-44, son of {m}21-11-20-42.
+
+## TCL 06, 52 [P363724]
+
+Период: Hellenistic (323-63 BC). Место находки: Uruk (mod. Warka). Жанр: Literary. Источник: https://cdli.earth/P363724
+Имена и темы (рус.): Ан (Ану), Инанна (Иштар), Энлиль, Энки (Эа, Эйя), ме, божественные силы
+
+Holy An, the great words of his mouth are not to be abrogated. The great gods bown down to him, like a curved staff, in approval of and in prayer to him. What you command is just. (Like) what a prince or lord has uttered, what you have commanded is obeyed. An, your lofty command takes precedence, who would say No to you? Father of the gods, your word, the foundation of heaven and earth, no god fails to heed it. Lord, you are the leader who takes only his own counsel, what should be our counsel? Grant your strength to the maiden Ištar, whom you have loved. Your reliable approval, weighty as heaven, make known (to her) in our assembly. Give to the mistress, whom you have loved, your combined divine powers. Let Kišar/Antu truly be the spouse equal with you, may she rise to the (equivalent) authority of your name. Moreover, in addition let her carry out herself the decrees of Enlil and Enki.
+
+(reverse)
+
+When she alone has taken hold of the nose-rope of heaven and earth, she shall be our strength! For An, the pleasant conversation produced happiness. He in his goodness of heart treated holy Inanna well. The commands of my Anu-ship are the complex fundament(?) of heaven which cannot be equaled. My fixed boundaries whose exteriors are fearsome and know no approaching, I am Anšar/Anu, the king's helper, do take hold of their band. Take for yourself the entire extent of their territory, exercise alone the rule of them! Come, rise up to my dais of kingship and dwell in the heights!

@@ -1,0 +1,107 @@
+An(?! [a-z])|Anu	Ан (Ану)	бог неба	deity
+Enlil|Ellil	Энлиль	верховный бог Ниппура, владыка ветра	deity
+Enki|Ea	Энки (Эа, Эйя)	бог мудрости и пресных вод, покровитель Эреду	deity
+Inana|Inanna|Ištar|Ishtar|Istar	Инанна (Иштар)	богиня любви и войны, планета Венера	deity
+Dumuzid|Dumuzi|Tammuz	Думузи (Таммуз)	бог-пастух, супруг Инанны	deity
+Ereškigala|Ereškigal|Ereshkigal|Allatu	Эрешкигаль	царица подземного мира	deity
+Nergal|Erra|Irra	Нергал (Эрра)	бог подземного мира, войны и мора	deity
+Utu|Šamaš|Shamash|Samas	Уту (Шамаш)	бог солнца и справедливости	deity
+Nanna|Suen|Sin(?! is\b)|Sîn	Нанна (Суэн, Син)	бог луны, покровитель Ура	deity
+Ninurta|Ninĝirsu|Ningirsu	Нинурта (Нингирсу)	бог-воитель и земледелец	deity
+Ninhursaĝa|Ninḫursaĝa|Ninhursag|Ninmaḫ|Ninmah|Nintud	Нинхурсаг (Нинмах, Нинту)	богиня-мать	deity
+Ninlil|Mullissu	Нинлиль (Муллиссу)	супруга Энлиля	deity
+Ninšubur|Papsukkal	Ниншубур	вестница Инанны	deity
+Nuska|Nusku	Нуску	визирь Энлиля, бог огня	deity
+Nisaba|Nidaba	Нисаба	богиня письма, зерна и счёта	deity
+Marduk|Merodach|Bel|Bēl	Мардук (Бел)	верховный бог Вавилона	deity
+Nabu|Nabû|Nebo	Набу	бог писцов, сын Мардука	deity
+Aššur|Ashur|Assur	Ашшур	верховный бог и город Ассирии	deity
+Adad|Iškur|Ishkur|Hadad	Адад (Ишкур)	бог грозы	deity
+Gula|Ninisina|Ninkarrak|Bau|Bawa	Гула (Нинисина, Бау)	богиня врачевания	deity
+Damu	Даму	бог врачевания и растительности	deity
+Ninĝišzida|Ningishzida|Ningizzida	Нингишзида	бог подземного мира и растительности	deity
+Namtar	Намтар	демон судьбы, посланник подземного мира	deity
+Asarluḫi|Asarluhi|Asalluḫi	Асаллухи	бог заклинаний, сын Энки	deity
+Tiamat	Тиамат	праматерь-море	deity
+Apsu|Abzu|Apsû	Апсу (Абзу)	подземный океан пресных вод	deity
+Kingu|Qingu	Кингу	предводитель войска Тиамат	deity
+Anunna|Anuna|Anunnaki	Ануннаки (Анунна)	собрание великих богов	deity
+Igigi	Игиги	младшие (небесные) боги	deity
+Anzud|Anzu|Zu	Анзуд (Анзу)	львиноголовый орёл	deity
+Huwawa|Ḫuwawa|Humbaba|Ḫumbaba	Хувава (Хумбаба)	страж кедрового леса	deity
+Tašmetu|Tashmetum	Ташмету	супруга Набу	deity
+Zarpanitu|Zarpanītu|Ṣarpanitu	Царпаниту	супруга Мардука	deity
+Nanaya|Nanaja	Нанайя	богиня любви	deity
+Ninkasi	Нинкаси	богиня пива	deity
+Nanše|Nanshe	Нанше	богиня справедливости и рыбы, Лагаш	deity
+Šara	Шара	бог города Уммы	deity
+Ĝeštin-ana|Geshtinanna	Гештинанна	сестра Думузи	deity
+Gilgameš|Gilgamesh|Gilgamish|Bilgames	Гильгамеш (Бильгамес)	царь Урука, герой эпоса	person
+Enkidu|Engidu	Энкиду	друг Гильгамеша	person
+Zi-ud-sura|Ziusudra	Зиусудра	шумерский герой потопа	person
+Uta-napishtim|Ut-napishtim|Utnapishtim|Uta-Napishtim	Утнапишти	вавилонский герой потопа	person
+Atrahasis|Atra-hasis|Atraḫasīs	Атрахасис	герой потопа «премудрый»	person
+Adapa	Адапа	мудрец из Эреду	person
+Etana	Этана	царь Киша, поднявшийся на орле	person
+Lugalbanda	Лугальбанда	царь Урука, отец Гильгамеша	person
+Enmerkar	Энмеркар	царь Урука	person
+Šulgi|Shulgi	Шульги	царь III династии Ура	person
+Ur-Namma|Ur-Nammu|Ur-Engur	Ур-Намму	основатель III династии Ура	person
+Šu-Suen	Шу-Суэн	царь Ура	person
+Ibbi-Suen	Ибби-Суэн	последний царь III династии Ура	person
+Gudea	Гудеа	правитель Лагаша	person
+Sargon	Саргон	царь Аккада (Древний) либо ассирийский Саргон II	person
+Naram-Suen|Naram-Sin	Нарам-Суэн	царь Аккада	person
+Išme-Dagan|Ishme-Dagan	Ишме-Даган	царь Исина	person
+Hammurabi|Ḫammurabi|Hammu-rabi	Хаммурапи	царь Вавилона, законодатель	person
+Enheduana|Enḫeduana|Enheduanna	Энхедуанна	жрица, первая известная по имени поэтесса	person
+Sennacherib	Синаххериб	царь Ассирии	person
+Esarhaddon	Асархаддон	царь Ассирии	person
+Ashurbanipal|Assurbanipal	Ашшурбанапал	царь Ассирии, собиратель библиотеки	person
+Tiglath-pileser|Tiglath-Pileser	Тиглатпаласар	цари Ассирии	person
+Ashurnasirpal	Ашшурнацирапал	цари Ассирии	person
+Shalmaneser	Салманасар	цари Ассирии	person
+Nebuchadnezzar	Навуходоносор	цари Вавилона	person
+Nabonidus	Набонид	последний царь Нововавилонского царства	person
+Cyrus	Кир	царь Персии	person
+Unug|Uruk|Erech	Урук (Унуг)	город Инанны и Гильгамеша	place
+Urim|Ur	Ур (Урим)	город бога луны	place
+Nibru|Nippur	Ниппур (Нибру)	священный город Энлиля	place
+Eridug|Eridu	Эреду	город Энки	place
+Lagaš|Lagash	Лагаш	город-государство Шумера	place
+Ĝirsu|Girsu	Гирсу	столица Лагаша	place
+Kiš|Kish	Киш	древний город Аккада	place
+Agade|Akkad	Аккад (Агаде)	столица Саргона	place
+Babylon	Вавилон		place
+Borsippa	Борсиппа	город Набу	place
+Sippar	Сиппар	город Шамаша	place
+Isin	Исин		place
+Larsa|Larsam	Ларса		place
+Umma	Умма		place
+Šuruppag|Shuruppak|Shurippak	Шуруппак	город героя потопа	place
+Nineveh	Ниневия	столица Ассирии	place
+Calah|Kalḫu|Kalhu	Кальху (Нимруд)	столица Ассирии	place
+Aratta	Аратта	легендарная страна на востоке	place
+Dilmun	Дильмун (Тильмун)	священная земля, Бахрейн	place
+Meluḫa|Meluhha|Meluḫḫa	Мелухха	страна в долине Инда	place
+Magan	Маган	Оман	place
+Elam	Элам		place
+Sumer	Шумер		place
+Assyria	Ассирия		place
+Amurru|Martu|Mardu|Amorite	амореи (Марту, Амурру)	западные кочевники	place
+E-kur|Ekur	Экур	храм Энлиля в Ниппуре	place
+E-ana|Eana|Eanna	Эанна	храм Инанны в Уруке	place
+Esagil|Esagila|E-sagila	Эсагила	храм Мардука в Вавилоне	place
+flood|deluge|Deluge|Flood	потоп		theme
+underworld|nether world|netherworld	подземный мир (Кур, Иркалла)		theme
+divine powers	ме, божественные силы		theme
+eclipse	затмение		theme
+omen|omens|extispicy	предзнаменование, гадание		theme
+incantation|incantations|exorcist|exorcists	заклинание, заклинатель		theme
+lamentation|lament	плач		theme
+proverb	пословица		theme
+temple	храм		theme
+priest|priests|priestess	жрец, жрица		theme
+marriage|wife	брак, жена		theme
+slave|slaves	раб		theme
+witness|witnesses	свидетель, сделка		theme
