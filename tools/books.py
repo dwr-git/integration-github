@@ -16,7 +16,7 @@ def era(p):
     return (PER.get(k,'Период не указан' if 'не указан' in p or 'uncertain' in k or not k or 'unknown' in k else p.split('(')[0].strip())+(f' ({y})' if y else ''))
 def yr(p):
     m=re.search(r'(\d{3,4})',p); return -int(m[1]) if m else 0
-LT={'Laws of Hammurapi':'Законы Хаммурапи','Laws of Ur-Namma':'Законы Ур-Намму','Laws of Lipit-Ishtar':'Законы Липит-Иштара','Laws of Eshnunna':'Законы Эшнунны','MA Laws':'Среднеассирийские законы'}
+LT={'ludlul bēl nēmeqi) composite':'Невинный страдалец (Лудлуль бел немеки)','Descent of Ishtar (composite)':'Нисхождение Иштар','Poor Man of Nippur) composite':'Бедняк из Ниппура','Gilgamesh and Aga) composite':'Гильгамеш и Ага','Enkidu and the Netherworld) composite':'Гильгамеш, Энкиду и подземный мир','Why do you curse me?) composite':'Врач из Исина («Зачем ты меня бранишь?»)','Laws of Hammurapi':'Законы Хаммурапи','Laws of Ur-Namma':'Законы Ур-Намму','Laws of Lipit-Ishtar':'Законы Липит-Иштара','Laws of Eshnunna':'Законы Эшнунны','MA Laws':'Среднеассирийские законы'}
 for x in T.values():
     if x['id'].startswith('CDLI-'):
         x['title']=x['title'].rsplit(' (',1)[0] if x['title'].count(' (')==1 else re.split(r' \((?=[а-я])',x['title'])[0]
